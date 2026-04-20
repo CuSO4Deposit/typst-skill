@@ -1,0 +1,7 @@
+interface:
+  display_name: "Typst"
+  short_description: "Write, compile, and preview Typst files."
+  default_prompt: "Use $typst to write, edit, compile, or preview a Typst document."
+
+policy:
+  allow_implicit_invocation: true
